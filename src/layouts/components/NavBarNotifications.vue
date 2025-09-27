@@ -16,7 +16,7 @@ const notifications = ref([
   {
     id: 2,
     text: 'Tom Holland',
-    title: 'New user registered.',
+    title: 'Headlines user registered.',
     subtitle: '5 hours ago',
     time: 'Yesterday',
     isSeen: false,
@@ -24,7 +24,7 @@ const notifications = ref([
   {
     id: 3,
     img: avatar5,
-    title: 'New message received 👋🏻',
+    title: 'Headlines message received 👋🏻',
     subtitle: 'You have 10 unread messages',
     time: '11 Aug',
     isSeen: true,
@@ -42,7 +42,7 @@ const notifications = ref([
     id: 5,
     img: avatar3,
     title: 'Received Order 📦',
-    subtitle: 'New order received from john',
+    subtitle: 'Headlines order received from john',
     time: '19 Mar',
     isSeen: true,
   },
@@ -80,11 +80,6 @@ const handleNotificationClick = notification => {
 </script>
 
 <template>
-  <Notifications
-    :notifications="notifications"
-    @remove="removeNotification"
-    @read="markRead"
-    @unread="markUnRead"
-    @click:notification="handleNotificationClick"
-  />
+  <Notifications :notifications="notifications" @remove="removeNotification" @read="markRead" @unread="markUnRead"
+    @click:notification="handleNotificationClick" />
 </template>

@@ -5,8 +5,13 @@ export default [
     icon: { icon: 'tabler-smart-home' },
   },
   {
-    title: 'Second page',
-    to: { name: 'second-page' },
+    title: 'About us',
+    to: { name: 'about-us' },
+    icon: { icon: 'tabler-file' },
+  },
+  {
+    title: 'Contact us',
+    to: { name: 'contact-us' },
     icon: { icon: 'tabler-file' },
   },
 ]

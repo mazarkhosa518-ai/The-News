@@ -54,10 +54,10 @@ module.exports = {
     // add parens ony when required in arrow function
     'arrow-parens': ['error', 'as-needed'],
 
-    // add new line above comment
-    'newline-before-return': 'error',
+    // add head line above comment
+    'headline-before-return': 'error',
 
-    // add new line above comment
+    // add head line above comment
     'lines-around-comment': [
       'error',
       {
@@ -72,8 +72,8 @@ module.exports = {
 
     // Ignore _ as unused variable
 
-    'array-element-newline': ['error', 'consistent'],
-    'array-bracket-newline': ['error', 'consistent'],
+    'array-element-headline': ['error', 'consistent'],
+    'array-bracket-headline': ['error', 'consistent'],
 
     'vue/multi-word-component-names': 'off',
 
@@ -87,7 +87,7 @@ module.exports = {
 
     // Plugin: eslint-plugin-import
     'import/prefer-default-export': 'off',
-    'import/newline-after-import': ['error', { count: 1 }],
+    'import/headline-after-import': ['error', { count: 1 }],
     'no-restricted-imports': ['error', 'vuetify/components'],
 
     // For omitting extension for ts files
@@ -122,7 +122,7 @@ module.exports = {
     'promise/catch-or-return': 'off',
 
     // ESLint plugin vue
-    'vue/block-tag-newline': 'error',
+    'vue/block-tag-headline': 'error',
     'vue/component-api-style': 'error',
     'vue/component-name-in-template-casing': ['error', 'PascalCase', { registeredComponentsOnly: false }],
     'vue/custom-event-name-casing': ['error', 'camelCase', {
@@ -131,7 +131,7 @@ module.exports = {
       ],
     }],
     'vue/define-macros-order': 'error',
-    'vue/html-comment-content-newline': 'error',
+    'vue/html-comment-content-headline': 'error',
     'vue/html-comment-content-spacing': 'error',
     'vue/html-comment-indent': 'error',
     'vue/match-component-file-name': 'error',

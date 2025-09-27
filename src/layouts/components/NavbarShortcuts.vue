@@ -20,9 +20,9 @@ const shortcuts = [
   },
   {
     icon: 'tabler-layout',
-    title: 'Dashboard',
-    subtitle: 'Dashboard Analytics',
-    to: { name: 'dashboards-analytics' },
+    title: 'Headlines',
+    subtitle: 'Headlines Analytics',
+    to: { name: 'headlines-analytics' },
   },
   {
     icon: 'tabler-settings',
